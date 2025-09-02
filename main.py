@@ -1,0 +1,13 @@
+def palind(r):
+    e = len(r)-1
+    s = 0
+    while(s<e):
+        if(r[s]!=r[e]):
+            return False
+        s+=1
+        e-=1
+    return True
+if (palind(r)):
+    print("the tuple is flip flop"     )
+else:
+    print("the tupil is not flip flop")
